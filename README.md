@@ -59,19 +59,9 @@ I’m **Shubham Gite**, a passionate Full Stack Developer with hands-on experien
 <br>
 
 ## 🚀 Upcoming Projects
-
-
----
-
-## 🛠️ IoT Projects (Patented)
-
+!.FarmConnect (Full Stack)
 
 ---
-
-## 📖 Author of Books
-
-
-
 
 ## 📊 GitHub Stats
 
