@@ -67,7 +67,7 @@ I’m **Shubham Gite**, a passionate Full Stack Developer with hands-on experien
 
   
   <!-- Streak Stats -->
-  <img src="https://nirzak-streak-stats.vercel.app/?user=SHUBHAM-GITE-13&theme=dark&hide_border=false" alt="ShubhamGite's GitHub Streak" />
+  <img src="https://nirzak-streak-stats.vercel.app/?user=SHUBHAM-GITE-13&theme=dark&hide_border=false" alt="SHUBHAM-GITE-13's GitHub Streak" />
 </div>
 
 <br>
